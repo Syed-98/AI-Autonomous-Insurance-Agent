@@ -1,0 +1,70 @@
+
+ACORD AUTOMOBILE LOSS NOTICE
+DATE (MM/DD/YYYY): 04/05/2024
+
+AGENCY:
+NAME: Global Insurance Partners
+PHONE: (555) 456-7890
+ADDRESS: 100 Corporate Drive, Business City, CA 90210
+
+CARRIER:
+POLICY NUMBER: POL-2024-009876
+NAIC CODE: 22222
+LINE OF BUSINESS: Personal Auto
+
+INSURED:
+NAME OF INSURED: Maria Elena Rodriguez
+INSURED'S MAILING ADDRESS: 654 Maple Drive, Business City, CA 90211
+DATE OF BIRTH: 12/03/1990
+MARITAL STATUS: M (Married)
+PRIMARY PHONE: (555) 777-8888 (CELL)
+PRIMARY E-MAIL ADDRESS: maria.rodriguez@email.com
+
+LOSS:
+DATE OF LOSS AND TIME: 04/05/2024 08:20 AM
+LOCATION OF LOSS:
+STREET: 200 Highway 101
+CITY: Business City
+STATE: CA
+ZIP: 90212
+
+POLICE OR FIRE DEPARTMENT CONTACTED: Yes
+REPORT NUMBER: BC-2024-00789
+
+DESCRIPTION OF ACCIDENT:
+Multi-vehicle collision on highway during rush hour. Vehicle was struck from behind and pushed 
+into vehicle in front. Chain reaction accident involving 4 vehicles total. Weather conditions 
+were clear. Road conditions were dry.
+
+INSURED VEHICLE:
+VEH #: 1
+YEAR: 2021
+MAKE: BMW
+MODEL: X5
+BODY TYPE: SUV
+V.I.N.: 5UXCR6C05M9A12345
+PLATE NUMBER: CA-7ABC89
+STATE: CA
+
+OWNER'S NAME AND ADDRESS: Maria Elena Rodriguez (Same as insured)
+
+DRIVER'S NAME AND ADDRESS: Maria Elena Rodriguez (Same as owner)
+DRIVER'S LICENSE NUMBER: D555666777
+STATE: CA
+PURPOSE OF USE: Personal
+USED WITH PERMISSION: Y
+
+DESCRIBE DAMAGE:
+Extensive front and rear damage. Both bumpers destroyed. Hood and trunk damaged. 
+Radiator and engine components may be affected. Frame damage suspected.
+
+ESTIMATE AMOUNT: $42,500.00
+WHERE CAN VEHICLE BE SEEN?: Elite Auto Body, 500 Repair Avenue, Business City, CA 90213
+
+OTHER VEHICLE / PROPERTY DAMAGED:
+VEH #: 1
+YEAR: 2019
+MAKE: Chevrolet
+MODEL: Silverado
+V.I.N.: 1GCVKREC5KZ123456
+PLATE NUMBER: CA-8DEF90

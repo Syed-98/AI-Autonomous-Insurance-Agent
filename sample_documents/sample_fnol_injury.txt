@@ -1,0 +1,73 @@
+
+ACORD AUTOMOBILE LOSS NOTICE
+DATE (MM/DD/YYYY): 03/10/2024
+
+AGENCY:
+NAME: Premium Insurance Group
+PHONE: (555) 345-6789
+ADDRESS: 789 Business Blvd, Metropolis, NY 10001
+
+CARRIER:
+POLICY NUMBER: POL-2024-005678
+NAIC CODE: 11111
+LINE OF BUSINESS: Personal Auto
+
+INSURED:
+NAME OF INSURED: Robert James Wilson
+INSURED'S MAILING ADDRESS: 321 Pine Street, Metropolis, NY 10002
+DATE OF BIRTH: 08/15/1978
+MARITAL STATUS: S (Single)
+PRIMARY PHONE: (555) 444-5555 (CELL)
+PRIMARY E-MAIL ADDRESS: robert.wilson@email.com
+
+LOSS:
+DATE OF LOSS AND TIME: 03/10/2024 05:45 PM
+LOCATION OF LOSS:
+STREET: 555 Broadway
+CITY: Metropolis
+STATE: NY
+ZIP: 10003
+
+POLICE OR FIRE DEPARTMENT CONTACTED: Yes
+REPORT NUMBER: MET-2024-00456
+
+DESCRIPTION OF ACCIDENT:
+T-bone collision at intersection. Driver and passenger were injured and transported to hospital 
+via ambulance. Driver sustained broken arm and whiplash. Passenger complained of back pain. 
+Medical treatment required. Police report available.
+
+INSURED VEHICLE:
+VEH #: 1
+YEAR: 2022
+MAKE: Honda
+MODEL: Accord
+BODY TYPE: Sedan
+V.I.N.: 1HGCV1F30NA123456
+PLATE NUMBER: NY-XYZ789
+STATE: NY
+
+OWNER'S NAME AND ADDRESS: Robert James Wilson (Same as insured)
+
+DRIVER'S NAME AND ADDRESS: Robert James Wilson (Same as owner)
+DRIVER'S LICENSE NUMBER: D987654321
+STATE: NY
+PURPOSE OF USE: Personal
+USED WITH PERMISSION: Y
+
+DESCRIBE DAMAGE:
+Severe damage to driver's side. Door panels crushed. Side airbags deployed. 
+Vehicle may be total loss.
+
+ESTIMATE AMOUNT: $18,000.00
+WHERE CAN VEHICLE BE SEEN?: Metro Auto Repair, 999 Service Road, Metropolis, NY
+
+INJURED:
+NAME & ADDRESS: Robert James Wilson, 321 Pine Street, Metropolis, NY 10002
+PHONE: (555) 444-5555
+AGE: 45
+EXTENT OF INJURY: Broken arm, whiplash, contusions
+
+NAME & ADDRESS: Sarah Wilson, 321 Pine Street, Metropolis, NY 10002
+PHONE: (555) 444-5556
+AGE: 42
+EXTENT OF INJURY: Back pain, neck strain
