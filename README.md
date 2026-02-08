@@ -13,6 +13,44 @@ A lightweight agent that extracts key fields from First Notice of Loss (FNOL) do
   - Specialist queue (injury claims)
 - **JSON Output**: Structured output with extracted fields, missing fields, routing recommendation, and reasoning
 
+## Approach
+
+### Architecture
+
+This agent uses a **rule-based NLP approach** with pattern matching for field extraction and intelligent routing:
+
+1. **Document Processing**
+   - Supports PDF (via pdfplumber/PyPDF2) and TXT formats
+   - Extracts text content for analysis
+
+2. **Field Extraction**
+   - Uses regex patterns optimized for ACORD form formats
+   - Extracts 16+ fields including policy info, incident details, and asset information
+   - Validates extracted data (dates, amounts, VINs)
+
+3. **Validation**
+   - Checks for 6 mandatory fields
+   - Identifies missing or incomplete data
+
+4. **Intelligent Routing**
+   - Priority-based decision tree:
+     1. Fraud detection (highest priority)
+     2. Injury claims → Specialist queue
+     3. Missing fields → Manual review
+     4. Damage amount → Fast-track or Standard processing
+
+5. **Output Generation**
+   - Returns structured JSON with all extracted data
+   - Provides human-readable routing reasoning
+
+### Technology Stack
+
+- **Language:** Python 3.x
+- **PDF Processing:** pdfplumber, PyPDF2
+- **Web Interface:** Streamlit
+- **Pattern Matching:** Regular expressions
+- **Architecture:** Object-oriented design with FNOLAgent class
+
 ## Installation
 
 ```bash
